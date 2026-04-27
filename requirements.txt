@@ -1,0 +1,4 @@
+python-telegram-bot
+qrcode
+Pillow
+Flask
